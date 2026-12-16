@@ -6,5 +6,13 @@ UI fixes:
 - Workspace switcher now closes when clicking outside it.
 - RTL logical positioning: the profile menu and workspace button no longer overlap, and the workspace control follows the rail direction.
 
+POS safety:
+- A duplicate-barcode result keeps the ambiguous barcode and the product choices visible.
+- Scanning again while the choice is unresolved is rejected with a warning instead of leaving the next scan stuck.
+- Choosing an option, pressing Escape, or clearing the search resumes scanning.
+
+Updater:
+- External/managed-false installations can report their database schema version, so updates are not refused with `schema version unavailable`.
+
 Built from the 4.1.11 application payload with the new frontend assets.
-Source marker: `REAL-App-20261216-fixes`.
+Source marker: `REAL-App-20261216-fixes2`.
