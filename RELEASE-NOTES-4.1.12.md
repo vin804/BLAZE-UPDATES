@@ -5,6 +5,7 @@ UI fixes:
 - Profile menu now closes when clicking outside it.
 - Workspace switcher now closes when clicking outside it.
 - RTL logical positioning: the profile menu and workspace button no longer overlap, and the workspace control follows the rail direction.
+- LTR regression fixed: the profile popover is no longer clipped, the Main workspace button is back at bottom-right, and numpad 1–9 duplicate selection is restored.
 
 POS safety:
 - A duplicate-barcode result keeps the ambiguous barcode and the product choices visible.
