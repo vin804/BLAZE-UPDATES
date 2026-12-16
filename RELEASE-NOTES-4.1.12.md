@@ -6,6 +6,8 @@ UI fixes:
 - Workspace switcher now closes when clicking outside it.
 - RTL logical positioning: the profile menu and workspace button no longer overlap, and the workspace control follows the rail direction.
 - LTR regression fixed: the profile popover is no longer clipped, the Main workspace button is back at bottom-right, and numpad 1–9 duplicate selection is restored.
+- Global update notice on every authenticated page with **Update now** / **Later**; it does not auto-apply.
+- A check-only update no longer leaves the status stuck on “Update in progress”.
 
 POS safety:
 - A duplicate-barcode result keeps the ambiguous barcode and the product choices visible.
