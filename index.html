@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BLAZE Updates</title>
+<style>
+body { margin:0; font-family: system-ui, sans-serif; background:#f4f7fb; color:#172033; }
+main { max-width: 760px; margin: 0 auto; padding: 48px 20px; }
+.card { background:#fff; border:1px solid #dce3ee; border-radius:14px; padding:28px; box-shadow:0 8px 30px rgba(20,40,80,.07); }
+h1 { margin:0 0 6px; font-size:34px; }
+p { line-height:1.55; color:#52627a; }
+.version { font-size:14px; color:#52627a; margin-bottom:24px; }
+.actions { display:flex; flex-wrap:wrap; gap:12px; margin:22px 0; }
+a.button { display:inline-block; padding:12px 18px; border-radius:9px; text-decoration:none; font-weight:600; }
+.primary { background:#1958d1; color:#fff; }
+.secondary { background:#eef3fd; color:#16438f; }
+.note { font-size:13px; border-top:1px solid #e5eaf2; padding-top:18px; margin-top:24px; }
+.error { color:#a32828; }
+</style>
+</head>
+<body>
+<main>
+  <div class="card">
+    <h1>BLAZE updates</h1>
+    <div class="version" id="version">Checking the latest version...</div>
+    <p>Download the latest BLAZE update. Keep your shop data, settings and printer setup. A backup is made before an update is installed.</p>
+    <div class="actions">
+      <a class="button primary" id="update" href="#" hidden>Download update file</a>
+      <a class="button secondary" id="installer" href="#" hidden>Download full installer</a>
+      <a class="button secondary" id="notes" href="#" hidden>Release notes</a>
+    </div>
+    <p class="note">The full installer is for a new computer. The update file is for a shop that already uses BLAZE. Do not use an old file when a newer version is offered here.</p>
+    <p class="note">The update file is checked before it is installed. If it does not match the published fingerprint, BLAZE refuses it.</p>
+  </div>
+</main>
+<script>
+fetch('latest.json', {cache: 'no-store'}).then(function (r) {
+  if (!r.ok) throw new Error('The update page is not available.');
+  return r.json();
+}).then(function (data) {
+  document.getElementById('version').textContent = 'Latest version: ' + data.version + (data.released_at ? ' — ' + data.released_at : '');
+  var update = document.getElementById('update');
+  update.href = data.update_url;
+  update.hidden = false;
+  var installer = document.getElementById('installer');
+  installer.href = data.installer_url;
+  installer.hidden = false;
+  if (data.notes_url) { var notes = document.getElementById('notes'); notes.href = data.notes_url; notes.hidden = false; }
+}).catch(function (error) {
+  document.getElementById('version').textContent = error.message;
+  document.getElementById('version').className = 'version error';
+});
+</script>
+</body>
+</html>
