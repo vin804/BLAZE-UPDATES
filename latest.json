@@ -1,12 +1,12 @@
 {
-  "version": "4.1.10",
-  "released_at": "2026-12-16T20:20:00+06:30",
-  "notes_url": "https://github.com/vin804/BLAZE-UPDATES/releases/tag/v4.1.10",
-  "installer_url": "https://github.com/vin804/BLAZE-UPDATES/releases/download/v4.1.10/BLAZE-Setup-4.1.10.exe",
-  "update_url": "https://github.com/vin804/BLAZE-UPDATES/releases/download/v4.1.10/BLAZE-update-4.1.10.zip",
+  "version": "4.1.11",
+  "released_at": "2026-12-16T22:05:00+06:30",
+  "notes_url": "https://github.com/vin804/BLAZE-UPDATES/releases/tag/v4.1.11",
+  "installer_url": "https://github.com/vin804/BLAZE-UPDATES/releases/download/v4.1.11/BLAZE-Setup-4.1.11.exe",
+  "update_url": "https://github.com/vin804/BLAZE-UPDATES/releases/download/v4.1.11/BLAZE-update-4.1.11.zip",
   "sha256": {
-    "installer": "9c2aaf1d8a58ffcd2c78a4b8b75a04c5c3ada8fd7e23cf53f6c9d5c60176e353",
-    "update": "19b9dc2596bd39a68dc15dd52f0c622797350d4f7370a93eac54a7c8b894a1fd"
+    "installer": "9240a242cf4f18cc75e94b1b295bac7a485ea9dd22b63ddfa2a0297b762bf5fc",
+    "update": "30f26677a664a628bea176b794a73d2270bdf3f714df626bda80dd0e355bf62b"
   },
   "min_version": "4.1.0",
   "schema_min": 1
